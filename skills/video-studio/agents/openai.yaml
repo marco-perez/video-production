@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Studio"
+  short_description: "Edit local footage and photos in plain language"
+  default_prompt: "Use $video-studio to help me make a video from my footage. Handle the technical steps and show me a first cut."
